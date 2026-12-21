@@ -12,11 +12,11 @@ export const campaign = {
   contacts: [] as { label: string; url: string }[],
 };
 export const familyItems = [
+  { am: "ቅመም", en: "Spices", amount: 600 },
   { am: "እንቁላል", en: "Egg", amount: 1000 },
   { am: "ዶሮ", en: "Chicken", amount: 1800 },
   { am: "ዘይት", en: "Oil", amount: 1700 },
   { am: "ሽንኩርት", en: "Onion", amount: 1300 },
-  { am: "ቅመም", en: "Spices", amount: 600 },
 ];
 // photo: '/images/eyoba.jpg'. Paste Amharic wishes exactly as written into `am`.
 type Child = {
