@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@theme{--color-forest:#174B35;--color-berry:#C83E32;--color-cream:#F4E9D5;--color-gold:#D7A95B;--color-ink:#252525;--font-serif:"Fraunces","Noto Serif Ethiopic",serif}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-serif);background:var(--color-cream);color:var(--color-ink);line-height:1.65}
+.wrap{max-width:68rem;margin:auto;padding:4.5rem 1.25rem}
+h1,h2{line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(2rem,6vw,3rem);margin-bottom:1.25rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:3rem;padding:.7rem 1.4rem;border:2px solid currentColor;font-weight:600;cursor:pointer}
+.solid{background:var(--color-berry);border-color:var(--color-berry);color:#fff}
+.tag{position:relative;background:#fff;padding:1rem 1rem 1.4rem;clip-path:polygon(12% 0,88% 0,100% 7%,100% 100%,0 100%,0 7%)}
+.tag:before{content:"";display:block;width:.9rem;height:.9rem;border-radius:9px;background:var(--color-cream);border:2px solid var(--color-gold);margin:0 auto .8rem}
+a:focus-visible,button:focus-visible{outline:3px solid var(--color-gold);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
