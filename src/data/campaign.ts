@@ -24,17 +24,51 @@ type Child = {
   name: string;
   age: number;
   photo?: string;
-  wish?: "shoes" | "jeans" | "shirt" | "hoodie";
+  wish?: "jeans" | "shirt" | "hoodie" | "shoes" | undefined;
   am?: string;
   byMother?: boolean;
 };
 export const children: Child[] = [
-  { id: "eyoba", name: "Eyoba", age: 5, wish: "shoes" },
-  { id: "tsion-a", name: "Tsion", age: 9, am: "" },
-  { id: "yoni", name: "Yoni", age: 15, wish: "jeans" },
-  { id: "tsion-b", name: "Tsion", age: 9, am: "" },
+  {
+    id: "tsion-a",
+    name: "Tsion",
+    age: 9,
+    wish: "shoes",
+    am: "",
+    photo: "/images/tsion.png",
+  },
+  {
+    id: "musa",
+    name: "Musa",
+    age: 12,
+    wish: "shoes",
+    photo: "/images/musa.png",
+  },
+  {
+    id: "yoni",
+    name: "Yoni",
+    age: 15,
+    wish: "jeans",
+    photo: "/images/yoni.jpg",
+  },
+
+  {
+    id: "tsion-b",
+    name: "Rozi",
+    wish: "shoes",
+    age: 9,
+    am: "",
+    photo: "/images/rozi.png",
+  },
   { id: "sadam", name: "Sadam", age: 17, wish: "shirt" },
-  { id: "musa", name: "Musa", age: 12, wish: "shoes" },
+
+  {
+    id: "eyoba",
+    name: "Eyoba",
+    age: 5,
+    wish: "shoes",
+    photo: "/images/eyoba.png",
+  },
   { id: "dere", name: "Dere", age: 14, wish: "hoodie" },
-  { id: "kal", name: "Kal", age: 1, am: "", byMother: true },
+  { id: "kal", name: "Kal", age: 2, wish: "shoes", am: "", byMother: true },
 ];
