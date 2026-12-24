@@ -45,6 +45,13 @@ export const children: Child[] = [
     photo: "/images/musa.png",
   },
   {
+    id: "eyoba2",
+    name: "Eyoba",
+    age: 5,
+    wish: "shoes",
+    photo: "/images/eyoba2.png",
+  },
+  {
     id: "yoni",
     name: "Yoni",
     age: 15,
@@ -69,6 +76,12 @@ export const children: Child[] = [
     wish: "shoes",
     photo: "/images/eyoba.png",
   },
-  { id: "dere", name: "Dere", age: 14, wish: "hoodie" },
+  {
+    id: "dere",
+    name: "Dere",
+    age: 14,
+    wish: "hoodie",
+    photo: "/images/dere.png",
+  },
   { id: "kal", name: "Kal", age: 2, wish: "shoes", am: "", byMother: true },
 ];
