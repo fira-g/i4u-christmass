@@ -165,9 +165,12 @@ export default function App() {
                     {t.wishL}
                     {k.byMother && `. ${t.mother}`}
                   </span>
-                  <p>
-                    my name is {k.name}. My wish for this Christmas is
-                    <span className="text-xl" lang={k.am ? "am" : undefined}>
+                  <p className="text-black">
+                    My name is {k.name}. My wish for this Christmas is{" "}
+                    <span
+                      className="text-xl text-forest"
+                      lang={k.am ? "am" : undefined}
+                    >
                       {k.wish ? t[k.wish] : k.am || t.pending}
                     </span>
                   </p>
